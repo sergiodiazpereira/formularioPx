@@ -1,0 +1,125 @@
+body{ /* El body por defecto tiene 8px de margin */
+    width: 1700px;
+    font-family: Arial;
+    margin: 0 auto;
+}
+
+header{
+    padding: 20px;
+    background-color: #00334d;
+    color: white;
+    text-align: center;
+}
+
+header h1{
+    font-size: 40px;
+}
+
+nav{
+    background-color: #006080;
+    padding: 20px;
+    text-align: center;
+}
+
+.divnav{
+    display: inline-block;
+    padding: 20px;
+    margin: 0 60px;
+    background-color: #00334d;
+    color: #e6f2f8;
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+main{
+    background-color: #ccc;
+    border: 5px solid #00334d;
+    text-align: center;
+    overflow: auto;
+}
+
+.divizquierdo{
+    background-color: #ccc;
+    width: 400px;
+    float: left;
+    border-right: 5px solid #00334d;
+    position: relative;
+    height: 548px;
+}
+
+.imagen{
+    margin: 30px auto;
+}
+
+.divizquierdo p{
+    margin: 0px 100px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.divizquierdo a{
+    display: inline-block;
+    padding: 15px;
+    background-color: #00334d;
+    color: #e6f2f8;
+    text-decoration: none;
+    font-weight: bolder;
+    font-size: 15px;
+    position: absolute;
+    left: 10px;
+    top: 460px;
+}
+
+.divcentral{
+    width: 1215px;
+    padding: 30px;
+    float: left;
+}
+
+.introform{
+    text-align: left;
+}
+
+.introform h3{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.formulario{
+    border: 2px solid #006080;
+    background-color: #e6f2f8;
+    padding: 20px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.inputs{
+    margin: 10px;
+    height: 25px;
+    color: blue;
+    border: 2px solid #00334d;
+}
+
+.inputsch{
+    margin: 0px 10px;
+}
+
+.labelsblock{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.labels{
+    font-weight: bold;
+}
+
+.labelch{
+    display: inline-block;
+    margin: 10px 0px;
+}
+
+.enviar{
+    width: 1170px;
+}
